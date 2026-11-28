@@ -115,6 +115,15 @@ a.contact-email:hover{transform:translateY(-3px);border-color:#55b8e2;background
 .contact-email.whatsapp-soon{opacity:.78;cursor:default;border-style:dashed;background:rgba(12,27,45,.62)}
 .contact-email.whatsapp-soon>b{background:#173d3d;border-color:#286c68;color:#83d9b4}
 .contact-email.whatsapp-soon label{margin:0 0 0 auto;padding:4px 9px;border-radius:20px;background:#173b3b;color:#91dec0;font-size:9px;white-space:nowrap}
+
+/* WhatsApp card (active, with phone number) */
+.contact-email.whatsapp-card{border-color:rgba(91,220,174,.3)}
+.contact-email.whatsapp-card>b{background:#173d3d;border-color:#286c68;color:#5fe0a6;font-size:22px}
+.contact-email.whatsapp-card>b i{line-height:1}
+.contact-email.whatsapp-card strong{direction:ltr;unicode-bidi:isolate;letter-spacing:.4px}
+.contact-email.whatsapp-card>i{color:#5fe0a6}
+a.contact-email.whatsapp-card:hover{border-color:#5fe0a6;background:linear-gradient(115deg,#174340,#10243b);box-shadow:0 10px 26px rgba(37,211,102,.14)}
+
 .submit-button{width:100%;min-height:48px;border-radius:9px;box-shadow:0 9px 25px #2879df26}
 .submit-button:focus-visible,.contact-email:focus-visible{outline:2px solid #7bdcf3;outline-offset:3px}
 body[dir=ltr] .contact-email{direction:ltr}
@@ -293,3 +302,16 @@ html,body,main,.pricing-section,.pricing-group,.price-grid,.price-card,.work-sec
 .portfolio-card .work-tag{align-self:flex-end;margin-top:auto;padding:9px 11px;border:1px solid rgba(112,214,242,.25);border-radius:7px;color:#8ee7fa;font-size:10px}
 .portfolio-note{margin:16px 0 0;color:#8fa5b8;font-size:10px;line-height:1.9}
 @media(max-width:700px){.portfolio-card .work-meta{padding:16px}.portfolio-card .work-meta h3{font-size:17px}.portfolio-card .work-tag{margin-top:12px;align-self:flex-start}.portfolio-image-link{aspect-ratio:16/9}}
+
+/* Social media: three round professional icons (Facebook, Instagram, Telegram) */
+.social-block{max-width:490px;margin-top:28px}
+.social-title{margin:0 0 14px;color:#8fa5bb;font-size:12px;font-weight:700;letter-spacing:.3px}
+.social-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.social-btn{position:relative;width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(112,183,229,.32);background:linear-gradient(145deg,rgba(22,48,74,.95),rgba(12,27,45,.95));color:#d8f3ff;font-size:21px;line-height:1;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.22),inset 0 0 14px rgba(85,184,226,.08);transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease,color .25s ease}
+.social-btn i{line-height:1}
+.social-btn:hover{transform:translateY(-4px) scale(1.06);color:#fff;border-color:transparent}
+.social-btn:focus-visible{outline:2px solid #7bdcf3;outline-offset:3px}
+.social-btn.facebook:hover{background:#1877f2;box-shadow:0 12px 26px rgba(24,119,242,.45)}
+.social-btn.instagram:hover{background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888);box-shadow:0 12px 26px rgba(220,39,67,.4)}
+.social-btn.telegram:hover{background:#229ed9;box-shadow:0 12px 26px rgba(34,158,217,.45)}
+@media(max-width:700px){.social-block{max-width:none}.social-btn{width:50px;height:50px;flex-basis:50px;font-size:20px}}
