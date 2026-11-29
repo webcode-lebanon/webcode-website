@@ -315,3 +315,14 @@ html,body,main,.pricing-section,.pricing-group,.price-grid,.price-card,.work-sec
 .social-btn.instagram:hover{background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888);box-shadow:0 12px 26px rgba(220,39,67,.4)}
 .social-btn.telegram:hover{background:#229ed9;box-shadow:0 12px 26px rgba(34,158,217,.45)}
 @media(max-width:700px){.social-block{max-width:none}.social-btn{width:50px;height:50px;flex-basis:50px;font-size:20px}}
+
+/* In-page "I'm not a robot" check: a small box that hugs the widget, centered in the form */
+.contact-form .h-captcha{grid-column:1/-1;justify-self:center;display:flex;align-items:center;justify-content:center;width:fit-content;max-width:100%;min-height:0;margin:4px auto 14px;padding:6px;border:1px solid #30465e;border-radius:9px;background:#091525;overflow:hidden}
+.contact-form .h-captcha iframe{max-width:none;flex:0 0 auto;display:block}
+
+/* Small headings above the contact cards and the social icons */
+.form-title,.social-title{display:flex;align-items:center;gap:10px;margin:0;color:#dbe9f6;font-size:15px;font-weight:700;letter-spacing:.2px}
+.form-title::before,.social-title::before{content:"";flex:0 0 18px;height:2px;border-radius:2px;background:var(--cyan)}
+.form-title{margin:0 0 14px}
+.contact-form-wrap{min-width:0}
+.social-title{margin-bottom:14px}
